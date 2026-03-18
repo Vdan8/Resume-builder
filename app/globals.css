@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F5F4F0;
+  --surface: #FFFFFF;
+  --border: #E4E2DC;
+  --text-primary: #1C1B18;
+  --text-secondary: #6B6960;
+  --text-muted: #9B9890;
+  --accent: #1A1A1A;
+  --positive: #16A34A;
+  --neutral: #D97706;
+  --negative: #DC2626;
+  --city-a: #2563EB;
+  --city-b: #7C3AED;
+}
+
+@theme inline {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+
+/* Font utility classes */
+.font-instrument-serif {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Number input hide spinner */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
